@@ -1,4 +1,5 @@
 ![make.fun](https://make.fun/badge/boost-x-daily-20261227-2000.svg)
+![rank](https://make.fun/badge/boost-x-daily-20261227-2000/Cici0221/makefun-boost-x-1227/rank.svg)
 
 # Boost make.fun's newest posts on X
 
